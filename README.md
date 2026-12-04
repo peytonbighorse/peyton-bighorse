@@ -1,7 +1,7 @@
 # Personal Website
 A personal website built to showcase the things I love - my chihuahua Georgie, video games, music, reading, and everything that drives my creativity.
 
-**Live site:** [https://www.peytonbighorse.com/](https://www.peytonbighorse.com/)
+**Live site:** [https://georgie-the-chihuahua.neocities.org/](https://georgie-the-chihuahua.neocities.org/)
 
 ## Built With
 
@@ -14,4 +14,4 @@ A personal website built to showcase the things I love - my chihuahua Georgie, v
 ## About Me
 
 I'm a designer, coder, and performer. I’m currently building interactive fan-focused tools and learning more about product and mobile design.
-[Website → peytonbighorse.com](https://www.peytonbighorse.com)
+[Personal Website](https://georgie-the-chihuahua.neocities.org/)

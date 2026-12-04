@@ -33,7 +33,7 @@ jobs:
       uses: bcomnes/deploy-to-neocities@v3
       with:
         api_key: ${{ secrets.NEOCITIES_API_KEY }}
-        cleanup: true
+        cleanup: false # set this to true if you want to delete files on neocities that are not in your dist_dir.
         dist_dir: public
         neocities_supporter: false # set this to true if you have a supporter account and want to bypass unsuported files filter.
-        preview_before_deploy: true
+        preview_before_deploy: false # set this to true if you want to see a preview of the files that will be deployed before they are actually deployed.

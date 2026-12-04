@@ -1,3 +1,0 @@
-/ccl-platformer https://ccl-platformer.netlify.app/  200
-/ccl-platformer/* https://ccl-platformer.netlify.app/:splat  200
-/assets/*    https://ccl-platformer.netlify.app/assets/:splat   200
